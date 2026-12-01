@@ -1,0 +1,17 @@
+ExifTool GUI 1.6.0-beta.1 — Windows x64
+
+1. Extraia este ZIP em uma pasta sua.
+2. Abra ExifToolGUI.exe. O ExifTool ja esta embutido.
+3. Para testar, use copias das imagens e mantenha os backups ativados.
+
+Nao precisa instalar Python/Perl/ExifTool nem executar como administrador.
+Preferencias: exif_gui_config.json ao lado do .exe quando houver permissao
+para gravar; caso contrario, em %APPDATA%\ExifToolGUI.
+
+Versao beta, sem assinatura digital de editor.
+A aba Scripts executa codigo do usuario; revise antes de executar.
+Verificar metadados nao significa validar assinaturas ou autoria.
+
+Uso do codigo proprio: PolyForm Noncommercial License 1.0.0, conforme LICENSE.
+Dependencias: THIRD_PARTY_NOTICES.md e pasta licenses.
+Preserve esses documentos quando redistribuir o pacote.

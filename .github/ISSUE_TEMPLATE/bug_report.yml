@@ -1,0 +1,28 @@
+name: Relatar problema
+description: Informe um erro ou comportamento inesperado.
+title: "[Erro] "
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Versão do programa e do Windows
+      placeholder: ExifTool GUI 1.6.0-beta.1, Windows 11 x64
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Passos para reproduzir
+      description: Descreva as ações, o resultado esperado e o que aconteceu.
+    validations:
+      required: true
+  - type: textarea
+    id: errors
+    attributes:
+      label: Mensagem de erro ou registro
+      description: Remova caminhos, nomes e outros dados pessoais antes de enviar.
+  - type: textarea
+    id: sample
+    attributes:
+      label: Formato e exemplo
+      description: Informe o formato do arquivo. Se anexar um exemplo, use um arquivo sem dados pessoais.

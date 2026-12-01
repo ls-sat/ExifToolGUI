@@ -1,0 +1,14 @@
+.venv/
+.cache/
+build/
+dist/
+exiftool/
+__pycache__/
+*.py[cod]
+*.spec
+exif_gui_config.json
+*.log
+.env
+.env.*
+Thumbs.db
+Desktop.ini
